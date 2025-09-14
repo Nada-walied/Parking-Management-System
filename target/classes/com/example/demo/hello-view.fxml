@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane fx:id="pane" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="730.0" prefWidth="600.0" style="-fx-background-image: url('https://i.pinimg.com/736x/3e/1d/d6/3e1dd6ca176c175456ed03c0119bcb63.jpg'); -fx-background-repeat: no-repeat; -fx-background-size: cover;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.demo.HelloController">
+   <children>
+      <Button layoutX="464.0" layoutY="105.0" mnemonicParsing="false" onAction="#scene3" prefHeight="28.0" prefWidth="86.0" style="-fx-font-family: verdana;" text="ADMIN" textFill="#5b2ee1">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Button>
+      <Button layoutX="14.0" layoutY="225.0" mnemonicParsing="false" onAction="#scene2" prefHeight="28.0" prefWidth="111.0" style="-fx-font-family: verdana;" text="CUSTOMER" textFill="#e7662e">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Button>
+      <Button layoutX="515.0" layoutY="619.0" mnemonicParsing="false" onAction="#EXIT" prefHeight="28.0" prefWidth="70.0" style="-fx-font-family: verdana;" text="EXIT" textFill="#e5af2e">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Button>
+   </children>
+</AnchorPane>

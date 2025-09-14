@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.paint.Color?>
+<?import javafx.scene.paint.LinearGradient?>
+<?import javafx.scene.paint.Stop?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="932.0" prefWidth="604.0" style="-fx-background-image: url('https://i.pinimg.com/736x/a2/e4/21/a2e421221afe9aa75bdac7d7afd0e4f5.jpg'); -fx-background-repeat: no-repeat; -fx-background-size: cover;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.demo.parkController">
+   <children>
+      <Label layoutX="426.0" layoutY="14.0" prefHeight="39.0" prefWidth="164.0" style="-fx-font-family: verdana;" text="👤Customer">
+         <font>
+            <Font size="27.0" />
+         </font>
+         <textFill>
+            <LinearGradient endX="0.6401515151515151" endY="1.0" startX="0.40151515467600396">
+               <stops>
+                  <Stop>
+                     <color>
+                        <Color red="1.0" green="0.9851852059364319" blue="0.9851852059364319" />
+                     </color>
+                  </Stop>
+                  <Stop offset="0.006729475100942127">
+                     <color>
+                        <Color red="1.0" green="0.9851852059364319" blue="0.9851852059364319" />
+                     </color>
+                  </Stop>
+                  <Stop offset="1.0">
+                     <color>
+                        <Color red="0.21052631735801697" green="0.21052631735801697" blue="0.21052631735801697" />
+                     </color>
+                  </Stop>
+               </stops>
+            </LinearGradient>
+         </textFill>
+      </Label>
+      <Button layoutX="256.0" layoutY="452.0" mnemonicParsing="false" onAction="#scene2" prefHeight="38.0" prefWidth="90.0" style="-fx-font-family: verdana;" text="BACK">
+         <textFill>
+            <LinearGradient endX="1.0" endY="1.0" startX="0.41287881632645934">
+               <stops>
+                  <Stop>
+                     <color>
+                        <Color red="0.8315789699554443" green="0.2279142290353775" blue="0.2279142290353775" />
+                     </color>
+                  </Stop>
+                  <Stop offset="1.0">
+                     <color>
+                        <Color red="0.1894736886024475" green="0.09684210270643234" blue="0.09684210270643234" />
+                     </color>
+                  </Stop>
+               </stops>
+            </LinearGradient>
+         </textFill>
+      </Button>
+      <TextField fx:id="entryIdField" layoutX="225.0" layoutY="180.0" promptText="Entry ID" />
+      <TextField fx:id="plateNumberField" layoutX="224.0" layoutY="145.0" promptText="Plate Number" />
+      <Button fx:id="printTicketButton" layoutX="261.0" layoutY="225.0" onAction="#printTicket" text="Print Ticket" />
+      <Button fx:id="payForParkingButton" layoutX="252.0" layoutY="262.0" onAction="#payForParking" text="Pay for Parking" />
+      <Button fx:id="monitorSpotsButton" layoutX="74.0" layoutY="132.0" onAction="#monitorFreeSpots" text="Monitor Free Spots" />
+      <Button fx:id="adviseFreeSpotButton" layoutX="424.0" layoutY="132.0" onAction="#adviseFreeSpot" text="Advise Free Spot" />
+      <Label fx:id="resultLabel" layoutX="220.0" layoutY="313.0" text="Results will be displayed here." wrapText="true" />
+   </children>
+</AnchorPane>
